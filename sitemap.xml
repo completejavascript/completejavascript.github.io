@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://about.phamvanlam.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://about.phamvanlam.com/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://about.phamvanlam.com/vi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://about.phamvanlam.com/"/>
+  </url>
+  <url>
+    <loc>https://about.phamvanlam.com/vi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://about.phamvanlam.com/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://about.phamvanlam.com/vi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://about.phamvanlam.com/"/>
+  </url>
+  <url>
+    <loc>https://about.phamvanlam.com/projects/complete-tools/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://about.phamvanlam.com/projects/complete-tools/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://about.phamvanlam.com/vi/projects/complete-tools/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://about.phamvanlam.com/projects/complete-tools/"/>
+  </url>
+  <url>
+    <loc>https://about.phamvanlam.com/vi/projects/complete-tools/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://about.phamvanlam.com/projects/complete-tools/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://about.phamvanlam.com/vi/projects/complete-tools/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://about.phamvanlam.com/projects/complete-tools/"/>
+  </url>
+  <url>
+    <loc>https://about.phamvanlam.com/projects/indoor-navigation/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://about.phamvanlam.com/projects/indoor-navigation/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://about.phamvanlam.com/vi/projects/indoor-navigation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://about.phamvanlam.com/projects/indoor-navigation/"/>
+  </url>
+  <url>
+    <loc>https://about.phamvanlam.com/vi/projects/indoor-navigation/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://about.phamvanlam.com/projects/indoor-navigation/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://about.phamvanlam.com/vi/projects/indoor-navigation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://about.phamvanlam.com/projects/indoor-navigation/"/>
+  </url>
+</urlset>
